@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "siiXzlJI4Q0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\taqwa\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.16\\microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512",
+    "C:\\Users\\taqwa\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.16\\microsoft.net.illink.tasks.8.0.16.nupkg.sha512",
+    "C:\\Users\\taqwa\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: An error occurred while sending the request.",
+      "projectPath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp1\\ConsoleApp1.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp1\\ConsoleApp1.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
