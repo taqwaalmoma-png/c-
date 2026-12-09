@@ -1,0 +1,15 @@
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\bin\Debug\net8.0\task2_c_sharp.exe
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\bin\Debug\net8.0\task2_c_sharp.deps.json
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\bin\Debug\net8.0\task2_c_sharp.runtimeconfig.json
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\bin\Debug\net8.0\task2_c_sharp.dll
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\bin\Debug\net8.0\task2_c_sharp.pdb
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.AssemblyInfoInputs.cache
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.AssemblyInfo.cs
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.csproj.CoreCompileInputs.cache
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.sourcelink.json
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.dll
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\refint\task2_c_sharp.dll
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.pdb
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\task2_c_sharp.genruntimeconfig.cache
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\task2_c_sharp\obj\Debug\net8.0\ref\task2_c_sharp.dll

@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp2\\",
+  "WorkspaceRootPath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\ConsoleApp2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8EAE4E9C-14DC-42C7-A08F-A9062AD9D751}|ConsoleApp2.csproj|c:\\users\\taqwa\\onedrive\\desktop\\taqwa\\c#\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8EAE4E9C-14DC-42C7-A08F-A9062AD9D751}|ConsoleApp2.csproj|c:\\users\\taqwa\\onedrive\\desktop\\taqwa\\c#\\c-\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EAE4E9C-14DC-42C7-A08F-A9062AD9D751}|ConsoleApp2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -24,23 +24,22 @@
               "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp1\\Program.cs",
-              "RelativeDocumentMoniker": "..\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\ConsoleApp1\\Program.cs",
               "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp1\\Program.cs",
-              "RelativeToolTip": "..\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "..\\..\\ConsoleApp1\\Program.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:39:32.901Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T18:39:32.901Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\ConsoleApp2\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\ConsoleApp2\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T18:33:49.59Z",
               "EditorCaption": ""

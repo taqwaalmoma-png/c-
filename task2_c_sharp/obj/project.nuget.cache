@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "iNqOZ3GGt7k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\taqwa\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.16\\microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512",
+    "C:\\Users\\taqwa\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.16\\microsoft.net.illink.tasks.8.0.16.nupkg.sha512",
+    "C:\\Users\\taqwa\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.16\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.16.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.DotNet.ILCompiler' 8.0.16 has a known high severity vulnerability, https://github.com/advisories/GHSA-p3jp-9v83-76w9",
+      "projectPath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj",
+      "libraryId": "Microsoft.DotNet.ILCompiler",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
