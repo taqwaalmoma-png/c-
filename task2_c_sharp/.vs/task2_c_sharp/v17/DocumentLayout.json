@@ -3,11 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F9023294-6CC7-4295-AE29-C322502F1B28}|task2_c_sharp.csproj|c:\\users\\taqwa\\onedrive\\desktop\\taqwa\\c#\\c-\\task2_c_sharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9023294-6CC7-4295-AE29-C322502F1B28}|task2_c_sharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\day2_inc_sharp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:task2_c_sharp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,32 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\day2_inc_sharp\\Program.cs",
-              "RelativeDocumentMoniker": "..\\..\\day2_inc_sharp\\Program.cs",
-              "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\day2_inc_sharp\\Program.cs",
-              "RelativeToolTip": "..\\..\\day2_inc_sharp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T15:46:11.09Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAB0AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T15:36:04.889Z",
+              "Title": "task2_c_sharp.csproj",
+              "DocumentMoniker": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj",
+              "RelativeDocumentMoniker": "task2_c_sharp.csproj",
+              "ToolTip": "C:\\Users\\taqwa\\OneDrive\\Desktop\\taqwa\\c#\\c-\\task2_c_sharp\\task2_c_sharp.csproj",
+              "RelativeToolTip": "task2_c_sharp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T09:01:06.135Z",
               "EditorCaption": ""
             }
           ]

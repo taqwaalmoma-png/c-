@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("task2_c_sharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c61a8aa7499eb63d0e270b303f970266d0187759")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb878b1865852b6038bb2dee96a0bb39f515853a")]
 [assembly: System.Reflection.AssemblyProductAttribute("task2_c_sharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("task2_c_sharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

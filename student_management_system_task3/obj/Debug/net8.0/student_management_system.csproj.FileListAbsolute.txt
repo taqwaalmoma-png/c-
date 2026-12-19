@@ -1,0 +1,5 @@
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\student_management_system\obj\Debug\net8.0\student_management_system.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\student_management_system\obj\Debug\net8.0\student_management_system.AssemblyInfoInputs.cache
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\student_management_system\obj\Debug\net8.0\student_management_system.AssemblyInfo.cs
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\student_management_system\obj\Debug\net8.0\student_management_system.csproj.CoreCompileInputs.cache
+C:\Users\taqwa\OneDrive\Desktop\taqwa\c#\c-\student_management_system\obj\Debug\net8.0\student_management_system.sourcelink.json

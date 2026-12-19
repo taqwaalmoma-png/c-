@@ -42,7 +42,7 @@ namespace HelloWorldApplication
 
             // Q3
             string[] colors = {"red","blue","green","rose","yellow","ruby" };
-            int occ_num= colors.Count(c => c.StartsWith("r"));
+            int occ_num= colors.Count(c => c.StartsWith("R"));
             Console.WriteLine(occ_num);
 
         }
